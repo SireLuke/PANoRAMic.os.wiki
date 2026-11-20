@@ -1,0 +1,1 @@
+All are welcome to to contribute for the betterment of PANoRAMic.os
